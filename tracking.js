@@ -37,9 +37,9 @@
     if (!PIXEL_ID || storedConsent() !== null || !document.body) return;
     var bar = document.createElement("div");
     bar.setAttribute("role", "region");
-    bar.setAttribute("aria-label", "Measurement choice");
+    bar.setAttribute("aria-label", "Cookie choice");
     bar.style.cssText = "position:fixed;left:16px;right:16px;bottom:16px;z-index:9999;background:#1c2430;color:#fff;border-radius:14px;padding:16px 18px;font:16px/1.5 -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;box-shadow:0 8px 30px rgba(0,0,0,.25)";
-    bar.innerHTML = "<div style='margin-bottom:10px'>We use measurement cookies to see which ads lead to visit requests. Nothing from your request form is shared.</div>";
+    bar.innerHTML = "<div style='margin-bottom:10px'>We use cookies to understand visits. Nothing from your request form is shared.</div>";
     function button(label, value) {
       var b = document.createElement("button");
       b.type = "button";
