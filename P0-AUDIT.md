@@ -49,11 +49,13 @@ touched here.
 - Operational gate still open: insurance/requirements, appointment
   capacity, remote-support process. Site copy does not claim them.
 
-## Ads tracking P0 — dormant code shipped
+## Ads tracking P0 — pixel set Dec 29, 2026, awaiting form redirect + event attach
 
-- tracking.js: dedicated Concierge pixel scaffold. PIXEL_ID is empty, so it
-  is fully dormant: no OpenAI script loads, no cookies, no banner, no events.
-  Verified by local test Dec 29, 2026 (configured=false, 0 scripts loaded).
+- tracking.js: dedicated Concierge Pixel ID 7DBkud15gUtjf8HhQJzNQo set Dec 29,
+  2026 from Amber/OpenAI email. Consent defaults false before init; banner
+  shows once; no measure event on homepage, none on thank-you without
+  consent, exactly one lead_created on thank-you with consent granted.
+  Verified by local mock test Dec 29, 2026.
 - When a Pixel ID is set: consent defaults false before init, a plain
   Allow/Decline banner shows once, decline deletes measurement cookies via
   oaiq consent false, and nothing fires before consent.
@@ -72,10 +74,10 @@ touched here.
 
 ### Activation checklist (owner/Amber, in order)
 
-1. Ads Manager, Meir Concierge account: Conversions > Data Sources, create
-   the dedicated Web Pixel for concierge.mlib.app. Never reuse the FIT pixel.
-2. Put that Pixel ID in tracking.js PIXEL_ID, deploy, confirm banner shows
-   and no event fires before Allow.
+1. DONE Dec 29, 2026: dedicated Concierge pixel created by Amber
+   (7DBkud15gUtjf8HhQJzNQo). Never reuse the FIT pixel.
+2. DONE Dec 29, 2026: Pixel ID set in tracking.js and deployed; consent
+   gate verified locally. Live banner check still owed in a real browser.
 3. Create the lead_created conversion event setting for that source and
    attach it to the existing "Meir Concierge-Loudoun County" campaign.
    Keep click objective, budget, audience, creative unchanged.

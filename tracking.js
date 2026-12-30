@@ -5,7 +5,7 @@
    submission is accepted. No form answers or personal details are sent. */
 (function () {
   "use strict";
-  var PIXEL_ID = ""; // TODO(owner): dedicated Meir Concierge Pixel ID from Ads Manager
+  var PIXEL_ID = "7DBkud15gUtjf8HhQJzNQo"; // dedicated Meir Concierge pixel (Amber, Dec 29, 2026)
   var CONSENT_KEY = "meir-concierge-measurement-consent";
   var LEAD_KEY = "meir-concierge-lead-event-id";
 
